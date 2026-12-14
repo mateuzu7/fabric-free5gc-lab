@@ -1,0 +1,20 @@
+[
+  {
+    "supi": "imsi-001010000000001",
+    "plmn": "00101",
+    "sst": 1,
+    "sd": "000001",
+    "dnn": "internet",
+    "key": "465B5CE8B199B49FAA5F0A2EE238A6BC",
+    "opc": "E8ED289DEBA952E4283B54E88E6183CA"
+  },
+  {
+    "supi": "imsi-001010000000002",
+    "plmn": "00101",
+    "sst": 1,
+    "sd": "000002",
+    "dnn": "streaming",
+    "key": "B199B49F465B5CE8E238A6BCAA5F0A2E",
+    "opc": "283B54E8E8ED289D8E6183CAEBA952E4"
+  }
+]
